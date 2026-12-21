@@ -1,0 +1,113 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 4360 >>
+stream
+BT 0 0 0 rg /F2 22 Tf 54 738.00 Td (PARTH PATIL) Tj ET
+BT 0.25 0.25 0.25 rg /F2 11 Tf 54 709.50 Td (Software Developer | Web & Mobile Applications) Tj ET
+BT 0.4 0.4 0.4 rg /F1 8.5 Tf 54 692.00 Td (8482931081  |  parthp1928@gmail.com  |  Nagpur, India) Tj ET
+BT 0.4 0.4 0.4 rg /F1 8.5 Tf 54 679.00 Td (github.com/Parth-191006  |  linkedin.com/in/parth-patil-988147321) Tj ET
+BT 0.4 0.4 0.4 rg /F2 8.5 Tf 54 654.00 Td (SUMMARY) Tj ET
+0.78 0.78 0.78 RG 0.6 w 54 640.00 m 558 640.00 l S
+BT 0 0 0 rg /F1 9.5 Tf 54 634.00 Td (Third-year undergraduate at Ramdeobaba University building full-stack web and mobile applications with) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 54 622.00 Td (React, Node.js, Firebase, Flutter and Python. Shipped a cross-platform productivity app with automated) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 54 610.00 Td (Android builds and a five-agent AI web app deployed on Railway. Top 5 among 1,500 teams at the VNIT AXIS) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 54 598.00 Td (AI Ideathon; 5+ hackathons; President of the IETE college committee.) Tj ET
+BT 0.4 0.4 0.4 rg /F2 8.5 Tf 54 574.00 Td (PROJECTS) Tj ET
+0.78 0.78 0.78 RG 0.6 w 54 560.00 m 558 560.00 l S
+BT 0 0 0 rg /F2 10 Tf 54 554.00 Td (TaskFlow - Mobile Productivity App  |  React Native \(Expo\), GitHub Actions) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 64 538.50 Td (-) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 538.50 Td (Built a mobile-first to-do app with Today, Focus, Habits, Inbox and Insights tabs to manage tasks,) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 526.50 Td (routines and focus time in one place.) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 64 512.50 Td (-) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 512.50 Td (Automated Android APK builds with GitHub Actions so each release is built without manual steps.) Tj ET
+BT 0 0 0 rg /F2 10 Tf 54 495.50 Td (Event Planning Assistant - Multi-Agent AI Web App  |  Python, Streamlit, Gemini, Railway) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 64 480.00 Td (-) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 480.00 Td (Designed a five-agent sequential pipeline \(Research, Design, Copy, Packaging, Judge\) that turns an event) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 468.00 Td (brief into a finished plan, using the Tavily Search API and Google Gemini.) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 64 454.00 Td (-) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 454.00 Td (Added an LLM-as-Judge agent to review output quality; deployed on Railway with a custom dark-themed UI and) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 442.00 Td (documented architecture diagrams.) Tj ET
+BT 0 0 0 rg /F2 10 Tf 54 425.00 Td (Fix-It-Campus - Campus Issue Reporting  |  Python, Streamlit, Gemini) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 64 409.50 Td (-) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 409.50 Td (Built a tool where students photograph a campus maintenance problem and submit it as a ticket for the) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 397.50 Td (maintenance team.) Tj ET
+BT 0 0 0 rg /F2 10 Tf 54 380.50 Td (Toxic Gas Sensor Helmet - Academic Project  |  ESP32, KiCad) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 64 365.00 Td (-) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 365.00 Td (Built a construction-worker safety helmet that detects toxic gases with MQ-2 and MQ-7 sensors and triggers) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 353.00 Td (buzzer, vibration and LED alerts, with a manual acknowledge button to clear alarms.) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 64 339.00 Td (-) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 339.00 Td (Simulated the logic in Wokwi, then designed and fabricated a single-layer PCB in KiCad.) Tj ET
+BT 0 0 0 rg /F2 10 Tf 54 322.00 Td (Recipe Pilot - Recipe Application  |  Flutter, Dart) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 64 306.50 Td (-) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 306.50 Td (Built an offline-first recipe app that turns any recipe into an organized shopping list.) Tj ET
+BT 0.4 0.4 0.4 rg /F2 8.5 Tf 54 282.50 Td (TECHNICAL SKILLS) Tj ET
+0.78 0.78 0.78 RG 0.6 w 54 268.50 m 558 268.50 l S
+BT 0 0 0 rg /F1 9.5 Tf 54 262.50 Td (Languages: TypeScript, JavaScript, Python, Dart, HTML, CSS) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 54 247.50 Td (Frontend & Mobile: React, React Native \(Expo\), Flutter, Streamlit) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 54 232.50 Td (Backend & Database: Node.js, Express, PostgreSQL, Firebase) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 54 217.50 Td (Auth & Security: JWT, Role-Based Access, Input Validation) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 54 202.50 Td (Tools & Deployment: Git, GitHub, GitHub Actions, Railway, Vercel, Google Gemini API) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Length 1687 >>
+stream
+BT 0.4 0.4 0.4 rg /F2 8.5 Tf 54 728.00 Td (LEADERSHIP & ACTIVITIES) Tj ET
+0.78 0.78 0.78 RG 0.6 w 54 714.00 m 558 714.00 l S
+BT 0 0 0 rg /F1 9.5 Tf 64 708.00 Td (-) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 708.00 Td (President, IETE College Committee: Lead the committee and its members in organising technical activities.) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 64 694.00 Td (-) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 694.00 Td (Hackathons: Participated in 5+ hackathons, including the GeeksforGeeks x Google Cloud Digital Campus Hack) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 682.00 Td (Sprint \(12-hour\).) Tj ET
+BT 0.4 0.4 0.4 rg /F2 8.5 Tf 54 658.00 Td (ACHIEVEMENTS) Tj ET
+0.78 0.78 0.78 RG 0.6 w 54 644.00 m 558 644.00 l S
+BT 0 0 0 rg /F1 9.5 Tf 64 638.00 Td (-) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 74 638.00 Td (Top 5 among 1,500 teams - VNIT AXIS AI Ideathon 2026.) Tj ET
+BT 0.4 0.4 0.4 rg /F2 8.5 Tf 54 614.00 Td (EDUCATION) Tj ET
+0.78 0.78 0.78 RG 0.6 w 54 600.00 m 558 600.00 l S
+BT 0 0 0 rg /F2 9.5 Tf 54 594.00 Td (Ramdeobaba University - Third Year) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 54 579.00 Td (Bachelor's degree \(undergraduate\)) Tj ET
+BT 0.4 0.4 0.4 rg /F2 8.5 Tf 54 554.00 Td (LANGUAGES) Tj ET
+0.78 0.78 0.78 RG 0.6 w 54 540.00 m 558 540.00 l S
+BT 0 0 0 rg /F1 9.5 Tf 54 534.00 Td (English, Hindi, Marathi; learning German and Japanese.) Tj ET
+BT 0.4 0.4 0.4 rg /F2 8.5 Tf 54 509.00 Td (LINKS) Tj ET
+0.78 0.78 0.78 RG 0.6 w 54 495.00 m 558 495.00 l S
+BT 0 0 0 rg /F1 9.5 Tf 54 489.00 Td (GitHub: github.com/Parth-191006) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 54 474.00 Td (LinkedIn: linkedin.com/in/parth-patil-988147321) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 54 459.00 Td (Email: parthp1928@gmail.com  |  Phone: 8482931081) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+7 0 obj
+<< /Type /Pages /Kids [5 0 R 6 0 R] /Count 2 >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000004566 00000 n 
+0000006305 00000 n 
+0000006441 00000 n 
+0000006577 00000 n 
+0000006640 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+6689
+%%EOF

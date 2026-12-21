@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9d9d9"/>
+      <stop offset="0.55" stop-color="#9c9c9c"/>
+      <stop offset="1" stop-color="#3a3a3a"/>
+    </linearGradient>
+    <linearGradient id="face3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bdbdbd"/>
+      <stop offset="1" stop-color="#6f6f6f"/>
+    </linearGradient>
+    <linearGradient id="shadow3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="grain3">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.22"/></feComponentTransfer>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg3)"/>
+
+  <!-- diagonal sunlight -->
+  <polygon points="0,0 330,0 800,600 470,600" fill="#ffffff" opacity="0.16"/>
+
+  <!-- building block in perspective -->
+  <polygon points="60,120 720,40 800,560 140,600" fill="url(#face3)"/>
+  <polygon points="720,40 800,40 800,560 800,560" fill="#2a2a2a"/>
+
+  <!-- balcony rows -->
+  <g>
+    <!-- row 1 -->
+    <polygon points="100,155 680,95 686,165 106,220" fill="#1a1a1a"/>
+    <polygon points="132,168 650,113 654,162 136,212" fill="#3d3d3d"/>
+    <polygon points="106,220 686,165 700,192 116,248" fill="url(#shadow3)"/>
+    <!-- row 2 -->
+    <polygon points="120,285 700,220 706,295 126,350" fill="#161616"/>
+    <polygon points="152,298 668,238 672,290 156,342" fill="#353535"/>
+    <polygon points="126,350 706,295 720,325 136,378" fill="url(#shadow3)"/>
+    <!-- row 3 -->
+    <polygon points="140,420 720,350 726,430 146,490" fill="#141414"/>
+    <polygon points="172,432 690,368 694,424 176,480" fill="#2f2f2f"/>
+    <polygon points="146,490 726,430 740,462 156,520" fill="url(#shadow3)"/>
+  </g>
+
+  <!-- vertical fins -->
+  <g fill="#0f0f0f">
+    <polygon points="252,120 266,118 306,592 292,594"/>
+    <polygon points="410,100 424,98 470,580 456,582"/>
+    <polygon points="566,80 580,78 630,566 616,568"/>
+  </g>
+
+  <!-- street corner -->
+  <polygon points="0,540 800,470 800,600 0,600" fill="#2b2b2b"/>
+  <polygon points="0,540 420,510 460,600 0,600" fill="#141414" opacity="0.8"/>
+
+  <!-- vignette + grain -->
+  <rect width="800" height="600" fill="url(#grain3)"/>
+  <radialGradient id="vig3" cx="0.5" cy="0.5" r="0.75">
+    <stop offset="0.5" stop-color="#000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.7"/>
+  </radialGradient>
+  <rect width="800" height="600" fill="url(#vig3)"/>
+</svg>
